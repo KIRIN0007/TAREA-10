@@ -1,0 +1,239 @@
+name,game,split
+Abaddon,dota2,train
+Alchemist,dota2,train
+Ancient Apparition,dota2,train
+Anti-Mage,dota2,test
+Arc Warden,dota2,train
+Axe,dota2,test
+Bane,dota2,test
+Beastmaster,dota2,train
+Bloodseeker,dota2,train
+Bounty Hunter,dota2,train
+Brewmaster,dota2,train
+Bristleback,dota2,train
+Broodmother,dota2,train
+Centaur Warrunner,dota2,train
+Chaos Knight,dota2,train
+Chen,dota2,train
+Clinkz,dota2,test
+Clockwerk,dota2,train
+Crystal Maiden,dota2,train
+Dark Willow,dota2,train
+Dawnbreaker,dota2,train
+Dazzle,dota2,train
+Death Prophet,dota2,train
+Disruptor,dota2,train
+Doom,dota2,train
+Dragon Knight,dota2,train
+Drow Ranger,dota2,train
+Earth Spirit,dota2,train
+Earthshaker,dota2,test
+Elder Titan,dota2,train
+Ember Spirit,dota2,train
+Enchantress,dota2,test
+Faceless Void,dota2,test
+Grimstroke,dota2,train
+Gyrocopter,dota2,test
+Hoodwink,dota2,test
+Huskar,dota2,test
+Invoker,dota2,train
+Io,dota2,train
+Jakiro,dota2,train
+Juggernaut,dota2,train
+Keeper of the Light,dota2,train
+Kez,dota2,train
+Kunkka,dota2,train
+Largo,dota2,train
+Legion Commander,dota2,test
+Leshrac,dota2,train
+Lich,dota2,train
+Lifestealer,dota2,test
+Lina,dota2,train
+Lion,dota2,test
+Lone Druid,dota2,train
+Luna,dota2,test
+Lycan,dota2,train
+Magnus,dota2,train
+Marci,dota2,train
+Mars,dota2,train
+Medusa,dota2,train
+Meepo,dota2,train
+Mirana,dota2,test
+Monkey King,dota2,test
+Morphling,dota2,train
+Muerta,dota2,train
+Naga Siren,dota2,test
+Nature's Prophet,dota2,train
+Necrophos,dota2,train
+Night Stalker,dota2,train
+Nyx Assassin,dota2,train
+Ogre Magi,dota2,train
+Omniknight,dota2,train
+Oracle,dota2,train
+Outworld Destroyer,dota2,train
+Pangolier,dota2,train
+Phantom Assassin,dota2,train
+Phantom Lancer,dota2,test
+Phoenix,dota2,train
+Primal Beast,dota2,train
+Puck,dota2,train
+Pudge,dota2,train
+Pugna,dota2,train
+Queen of Pain,dota2,test
+Razor,dota2,train
+Riki,dota2,train
+Ringmaster,dota2,test
+Rubick,dota2,test
+Sand King,dota2,train
+Shadow Demon,dota2,train
+Shadow Fiend,dota2,train
+Shadow Shaman,dota2,train
+Silencer,dota2,train
+Skywrath Mage,dota2,train
+Slardar,dota2,test
+Slark,dota2,train
+Snapfire,dota2,train
+Sniper,dota2,train
+Spectre,dota2,train
+Spirit Breaker,dota2,train
+Storm Spirit,dota2,train
+Sven,dota2,train
+Techies,dota2,train
+Templar Assassin,dota2,train
+Terrorblade,dota2,test
+Tidehunter,dota2,train
+Timbersaw,dota2,test
+Tinker,dota2,train
+Tiny,dota2,train
+Treant Protector,dota2,train
+Troll Warlord,dota2,train
+Tusk,dota2,train
+Underlord,dota2,train
+Undying,dota2,test
+Ursa,dota2,train
+Vengeful Spirit,dota2,train
+Venomancer,dota2,train
+Viper,dota2,train
+Visage,dota2,train
+Void Spirit,dota2,train
+Warlock,dota2,train
+Weaver,dota2,train
+Windranger,dota2,train
+Winter Wyvern,dota2,train
+Witch Doctor,dota2,train
+Wraith King,dota2,train
+Zeus,dota2,train
+Aamon,mlbb,train
+Akai,mlbb,train
+Aldous,mlbb,test
+Alice,mlbb,test
+Alpha,mlbb,train
+Alucard,mlbb,train
+Angela,mlbb,train
+Argus,mlbb,train
+Atlas,mlbb,train
+Aulus,mlbb,train
+Aurora,mlbb,train
+Badang,mlbb,train
+Balmond,mlbb,train
+Bane,mlbb,train
+Barats,mlbb,test
+Baxia,mlbb,train
+Beatrix,mlbb,train
+Belerick,mlbb,train
+Benedetta,mlbb,train
+Brody,mlbb,train
+Bruno,mlbb,test
+Carmilla,mlbb,train
+Cecilion,mlbb,train
+Chang'e,mlbb,train
+Chou,mlbb,train
+Claude,mlbb,test
+Clint,mlbb,train
+Cyclops,mlbb,train
+Diggie,mlbb,train
+Dyrroth,mlbb,train
+Edith,mlbb,test
+Esmeralda,mlbb,train
+Estes,mlbb,test
+Eudora,mlbb,train
+Fanny,mlbb,train
+Faramis,mlbb,test
+Floryn,mlbb,train
+Franco,mlbb,train
+Fredrinn,mlbb,train
+Freya,mlbb,train
+Gatotkaca,mlbb,test
+Gloo,mlbb,test
+Gord,mlbb,train
+Granger,mlbb,train
+Grock,mlbb,train
+Guinevere,mlbb,test
+Gusion,mlbb,train
+Hanabi,mlbb,train
+Hanzo,mlbb,train
+Harith,mlbb,train
+Harley,mlbb,train
+Hayabusa,mlbb,train
+Helcurt,mlbb,train
+Hilda,mlbb,train
+Hylos,mlbb,train
+Irithel,mlbb,train
+Jawhead,mlbb,train
+Johnson,mlbb,train
+Julian,mlbb,train
+Kadita,mlbb,train
+Kagura,mlbb,train
+Kaja,mlbb,train
+Karina,mlbb,train
+Karrie,mlbb,train
+Khaleed,mlbb,train
+Khufra,mlbb,test
+Kimmy,mlbb,train
+Lancelot,mlbb,train
+Lapu-Lapu,mlbb,test
+Layla,mlbb,train
+Leomord,mlbb,test
+Lesley,mlbb,train
+Ling,mlbb,train
+Lolita,mlbb,train
+Lunox,mlbb,train
+Luo Yi,mlbb,train
+Lylia,mlbb,train
+Martis,mlbb,train
+Masha,mlbb,train
+Mathilda,mlbb,train
+Melissa,mlbb,test
+Minotaur,mlbb,train
+Minsitthar,mlbb,train
+Miya,mlbb,train
+Moskov,mlbb,test
+Nana,mlbb,train
+Natalia,mlbb,train
+Natan,mlbb,train
+Odette,mlbb,train
+Paquito,mlbb,train
+Pharsa,mlbb,test
+Phoveus,mlbb,train
+Popol and Kupa,mlbb,test
+Rafaela,mlbb,train
+Roger,mlbb,train
+Ruby,mlbb,train
+Selena,mlbb,train
+Silvanna,mlbb,train
+Terizla,mlbb,test
+Thamuz,mlbb,train
+Uranus,mlbb,train
+Vale,mlbb,train
+Valentina,mlbb,train
+Valir,mlbb,test
+Vexana,mlbb,train
+Wanwan,mlbb,train
+X.Borg,mlbb,train
+Xavier,mlbb,test
+Yi Sun-shin,mlbb,train
+Yin,mlbb,train
+Yu Zhong,mlbb,train
+Yve,mlbb,test
+Zhask,mlbb,test
+Zilong,mlbb,train
