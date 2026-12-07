@@ -70,6 +70,12 @@ function portraitFor(hero) {
   return null;
 }
 
+function actionArrow() {
+  const arrow = element("span", "card-action-arrow", " ↗");
+  arrow.setAttribute("aria-hidden", "true");
+  return arrow;
+}
+
 function cardFor(hero) {
   const card = element("article", "hero-card");
   card.dataset.game = hero.game;
@@ -114,7 +120,8 @@ function cardFor(hero) {
   details.append(stats);
 
   const actions = element("div", "card-actions");
-  const modelButton = element("button", null, "Probar en árbol ↗");
+  const modelButton = element("button", null, "Probar en árbol");
+  modelButton.append(actionArrow());
   modelButton.type = "button";
   modelButton.setAttribute("aria-label", "Probar " + hero.name + " en el árbol");
   modelButton.addEventListener("click", () => {
@@ -123,7 +130,8 @@ function cardFor(hero) {
     window.location.hash = "laboratorio";
     $("#model-hero").focus({ preventScroll: true });
   });
-  const source = element("a", null, "Fuente ↗");
+  const source = element("a", null, "Fuente");
+  source.append(actionArrow());
   source.href = safeSource(hero.source);
   source.target = "_blank";
   source.rel = "noopener noreferrer";
